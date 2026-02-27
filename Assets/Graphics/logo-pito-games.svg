@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 80" width="300" height="80">
+  <defs><linearGradient id="pg" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#7c3aed"/><stop offset="100%" stop-color="#db2777"/>
+  </linearGradient></defs>
+  <rect width="300" height="80" rx="16" fill="#1a0533"/>
+  <rect x="8" y="8" width="64" height="64" rx="12" fill="url(#pg)"/>
+  <text x="40" y="52" text-anchor="middle" font-family="Georgia,serif" font-weight="900" font-size="32" fill="white">P</text>
+  <text x="90" y="38" font-family="Arial,sans-serif" font-weight="900" font-size="20" fill="white" letter-spacing="3">PITO</text>
+  <text x="90" y="58" font-family="Arial,sans-serif" font-weight="400" font-size="14" fill="#c4b5fd" letter-spacing="5">GAMES</text>
+</svg>

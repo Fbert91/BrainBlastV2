@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <defs>
+    <filter id="s"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#a78bfa" flood-opacity="0.35"/></filter>
+  </defs>
+  <rect width="80" height="80" rx="16" fill="#1e1b4b" filter="url(#s)"/>
+  <rect x="2" y="2" width="76" height="76" rx="14" fill="none" stroke="#a78bfa" stroke-width="2.5" opacity="0.7"/>
+  <rect x="6" y="6" width="68" height="28" rx="10" fill="white" opacity="0.04"/>
+  <text x="40" y="46" text-anchor="middle" dominant-baseline="middle" font-family="Arial,sans-serif" font-weight="900" font-size="38" fill="#c4b5fd">5</text>
+</svg>

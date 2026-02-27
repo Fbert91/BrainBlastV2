@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 60" width="220" height="60">
+  <defs>
+    <linearGradient id="pc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c3aed"/><stop offset="100%" stop-color="#db2777"/>
+    </linearGradient>
+    <filter id="gsh"><feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#7c3aed" flood-opacity="0.6"/></filter>
+  </defs>
+  <rect x="4" y="4" width="212" height="52" rx="14" fill="url(#pc)" filter="url(#gsh)"/>
+  <text x="110" y="33" text-anchor="middle" dominant-baseline="middle" font-family="Arial,sans-serif" font-weight="900" font-size="22" fill="white" letter-spacing="1">PERFECT CLEAR!</text>
+</svg>

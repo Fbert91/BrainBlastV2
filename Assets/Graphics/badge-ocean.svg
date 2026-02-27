@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <radialGradient id="rbg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.05"/>
+    </radialGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <circle cx="50" cy="50" r="46" fill="url(#rbg)" filter="url(#glow)"/>
+  <circle cx="50" cy="50" r="44" fill="none" stroke="#38bdf8" stroke-width="2.5" opacity="0.7"/>
+  <circle cx="50" cy="50" r="36" fill="none" stroke="#38bdf8" stroke-width="1" opacity="0.25"/>
+  <path d="M20,38 Q28,30 36,38 Q44,46 52,38 Q60,30 68,38 M20,45 Q28,37 36,45 Q44,53 52,45 Q60,37 68,45" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="50" y="85" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="11" fill="#38bdf8">Ocean</text>
+</svg>

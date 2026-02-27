@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 50" width="140" height="50">
+  <defs><filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <text x="20" y="36" text-anchor="middle" font-size="38" opacity="1" filter="url(#glow)">&#11088;</text>
+<text x="70" y="36" text-anchor="middle" font-size="38" opacity="1" filter="url(#glow)">&#11088;</text>
+<text x="120" y="36" text-anchor="middle" font-size="38" opacity="0.18" >&#11088;</text>
+
+</svg>

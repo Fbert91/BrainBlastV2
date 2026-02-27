@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <radialGradient id="rbg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#22c55e" stop-opacity="0.05"/>
+    </radialGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <circle cx="50" cy="50" r="46" fill="url(#rbg)" filter="url(#glow)"/>
+  <circle cx="50" cy="50" r="44" fill="none" stroke="#22c55e" stroke-width="2.5" opacity="0.7"/>
+  <circle cx="50" cy="50" r="36" fill="none" stroke="#22c55e" stroke-width="1" opacity="0.25"/>
+  <path d="M40,20 Q30,28 30,40 Q30,54 40,58 Q50,54 50,40 Q50,28 40,20 M25,35 Q40,30 55,35 M25,42 Q40,37 55,42" fill="none" stroke="#22c55e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="50" y="85" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="11" fill="#22c55e">Garden</text>
+</svg>

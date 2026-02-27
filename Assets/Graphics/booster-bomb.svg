@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <defs>
+    <filter id="sh"><feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#ef4444" flood-opacity="0.4"/></filter>
+  </defs>
+  <rect width="80" height="80" rx="18" fill="#ef4444" fill-opacity="0.15" filter="url(#sh)"/>
+  <rect x="2" y="2" width="76" height="76" rx="16" fill="none" stroke="#ef4444" stroke-width="2.5" opacity="0.6"/>
+  <path d="M40,30 m-14,0 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0 M48,18 Q55,10 58,14" fill="none" stroke="#ef4444" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="40" y="72" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="11" fill="#ef4444">Bomb</text>
+</svg>
